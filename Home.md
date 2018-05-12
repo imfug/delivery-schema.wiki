@@ -1,4 +1,5 @@
 Overview & Goals
+
 ⦁	create a working group (WG) on the behalf of the IMF User Group to define an IMF -Delivery Specification / IMF Schema XML document that accurately describes CPL constraints for delivery
 
 ⦁	The WG needs to asses the feasibility as well as set the limitations of the proposed specification
